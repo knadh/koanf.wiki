@@ -53,7 +53,7 @@ import (
 )
 
 func main() {
-	b, _ := ioutil.ReadFile("/home/kailash/code/go/my/knadh/koanf/mock/mock.json")
+	b, _ := ioutil.ReadFile("mock/mock.json")
 	var v map[string]interface{}
 	json.Unmarshal(b, &v)
 	fmt.Println(v)
